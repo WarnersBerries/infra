@@ -1,0 +1,1 @@
+# Infra directory, all data is in docker-compose. Press run to run image, stop... well, to stop

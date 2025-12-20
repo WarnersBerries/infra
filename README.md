@@ -1,1 +1,2 @@
-# Infra directory, all data is in docker-compose. Press run to run image, stop... well, to stop
+# Все что нужно для запуска БД и т.п
+# Тут же можно добавить и другие нужные для реализации задач инфрастуктурные штучки, напр. Elastic
